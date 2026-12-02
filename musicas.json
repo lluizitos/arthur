@@ -253,19 +253,29 @@
   {
    "n": 11,
    "id": "pout-2",
-   "nome": "Pout 2",
-   "versao": null,
-   "status": "ajuste",
+   "nome": "Who's Lovin You",
+   "versao": "M6.1",
+   "status": "enviada",
    "ajustes": [
     {
      "texto": "Separar as duas músicas em duas faixas",
-     "feito": false
+     "feito": true
     },
     {
      "texto": "Afinar o “WHEEEN” em 0:15",
-     "feito": false
+     "feito": true
     }
-   ]
+   ],
+   "versoes": [
+    {
+     "nome": "Who's Lovin You (M6.1)",
+     "obs": "Versão nova",
+     "ouvir": "audio/whos-lovin-you-m6-1.mp3",
+     "mp3": "1BrEu6Hz6EBAIpPeB6vHkYbJBS63OG5es",
+     "wav": "1wnoTEu-N4-18Dd5Wat9vOyBmJuzhPFbL"
+    }
+   ],
+   "novo": "2026-12-02"
   },
   {
    "n": 12,
@@ -311,39 +321,69 @@
    "n": 14,
    "id": "sound-of-silence",
    "nome": "Sound of Silence",
-   "versao": null,
-   "status": "ajuste",
+   "versao": "M2",
+   "status": "enviada",
    "ajustes": [
     {
      "texto": "Tirar a intro instrumental de 1 min, mantendo a mulher gritando",
-     "feito": false
+     "feito": true
     },
     {
      "texto": "Aumentar um pouco a reação do público quando ele começa a cantar",
-     "feito": false
+     "feito": true
     }
-   ]
+   ],
+   "versoes": [
+    {
+     "nome": "Sound of Silence (M2)",
+     "obs": "Versão nova",
+     "ouvir": "audio/sound-of-silence-m2.mp3",
+     "mp3": "1v-BPGEAhcBCke42mjyfA0HmvX1lpqXkR",
+     "wav": "1fZ0UKhScPBtPl9Z2HMD6kB5sfmJFNbUl"
+    }
+   ],
+   "novo": "2026-12-02"
   },
   {
    "n": 15,
    "id": "the-scientist",
    "nome": "The Scientist",
-   "versao": null,
-   "status": "ajuste",
+   "versao": "M6.1",
+   "status": "enviada",
    "ajustes": [
     {
      "texto": "Aumentar a 2ª voz do VS no refrão com a banda toda",
-     "feito": false
+     "feito": true
     }
-   ]
+   ],
+   "versoes": [
+    {
+     "nome": "The Scientist (M6.1)",
+     "obs": "Versão nova",
+     "ouvir": "audio/the-scientist-m6-1.mp3",
+     "mp3": "1KFw2yylpFCDieiQiNgaZRELhwzm8GaGU",
+     "wav": "1wBlOZecfEM1AR5i7WYd2QpqGOmnZM5qk"
+    }
+   ],
+   "novo": "2026-12-02"
   },
   {
    "n": 16,
    "id": "bob-dylan",
    "nome": "Bob Dylan",
-   "versao": null,
-   "status": "ajuste",
-   "ajustes": []
+   "versao": "M5.1",
+   "status": "enviada",
+   "ajustes": [],
+   "versoes": [
+    {
+     "nome": "Bob Dylan (M5.1)",
+     "obs": "Versão nova",
+     "ouvir": "audio/bob-dylan-m5-1.mp3",
+     "mp3": "1OMEm4-es9U73sS1tbqnPzjUoSTSNg6F5",
+     "wav": "19HAK28enUC-uvSvg9WwM1uIfg0P8NZ9p"
+    }
+   ],
+   "novo": "2026-12-02"
   },
   {
    "n": 17,
