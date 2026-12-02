@@ -280,13 +280,23 @@
     {
       "n": 12,
       "id": "pout-2b",
-      "nome": "Pout 2 — 2ª música",
-      "versao": null,
-      "status": "ajuste",
+      "nome": "It's Now or Never",
+      "versao": "M6.1",
+      "status": "enviada",
       "ajustes": [
         {
           "texto": "Criar a faixa com a 2ª música do pout-pourri",
-          "feito": false
+          "feito": true
+        }
+      ],
+      "novo": "2026-12-02",
+      "versoes": [
+        {
+          "nome": "It's Now or Never (M6.1)",
+          "obs": "Versão nova",
+          "ouvir": "audio/its-now-or-never-m6-1.mp3",
+          "mp3": "1xtKCszIYI3guMymLsOaQq4Lamqg1E4mM",
+          "wav": "1YxhGm4KHdVDAdWuLYuLh-zno-WgdCsGd"
         }
       ]
     },
