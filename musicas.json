@@ -1,405 +1,405 @@
 {
- "atualizado": "24/11/2026",
- "geral": [
-  "Fade de 0,5 s no início e no fim de todas as músicas"
- ],
- "envio_url": "",
- "musicas": [
-  {
-   "n": 1,
-   "id": "intro",
-   "nome": "Intro / Feeling Good",
-   "versao": "M8.1",
-   "status": "enviada",
-   "ajustes": [
+  "atualizado": "24/11/2026",
+  "geral": [
+    "Fade de 0,5 s no início e no fim de todas as músicas"
+  ],
+  "envio_url": "",
+  "musicas": [
     {
-     "texto": "Corrigir a voz abafada em 1:50",
-     "feito": true
+      "n": 1,
+      "id": "intro",
+      "nome": "Intro / Feeling Good",
+      "versao": "M8.1",
+      "status": "enviada",
+      "ajustes": [
+        {
+          "texto": "Corrigir a voz abafada em 1:50",
+          "feito": true
+        },
+        {
+          "texto": "Aumentar as ambiências do público no “Alô Divinópolis”",
+          "feito": true
+        },
+        {
+          "texto": "Separar How Deep Is Your Love em faixa nova",
+          "feito": true
+        }
+      ],
+      "versoes": [
+        {
+          "nome": "Intro / Feeling Good (M8.1)",
+          "obs": "Versão nova",
+          "ouvir": "audio/intro-m8-1.mp3",
+          "mp3": "1k8br3QaPF0uH4BVMG6AgtITfbUQmqean",
+          "wav": "1YCna96ekgqUTMS_Hf80xO5Ei1mtSrFr2"
+        }
+      ],
+      "novo": "2026-11-26"
     },
     {
-     "texto": "Aumentar as ambiências do público no “Alô Divinópolis”",
-     "feito": true
+      "n": 2,
+      "id": "how-deep",
+      "nome": "How Deep Is Your Love",
+      "versao": "M8",
+      "status": "enviada",
+      "ajustes": [
+        {
+          "texto": "Criar a faixa separada da abertura",
+          "feito": true
+        },
+        {
+          "texto": "Se der, tirar a risada grossa no final",
+          "feito": true
+        }
+      ],
+      "versoes": [
+        {
+          "nome": "How Deep Is Your Love (M8)",
+          "obs": "Versão nova",
+          "ouvir": "audio/how-deep-m8.mp3",
+          "mp3": "1Thu2KvGdt8_iaVC6q79cAlbKjfmjtYdE",
+          "wav": "1K0dw4Z74WWAhg8EHJeqrUtV5Wzln3Ono"
+        }
+      ],
+      "novo": "2026-11-26"
     },
     {
-     "texto": "Separar How Deep Is Your Love em faixa nova",
-     "feito": true
-    }
-   ],
-   "versoes": [
-    {
-     "nome": "Intro / Feeling Good (M8.1)",
-     "obs": "Versão nova",
-     "ouvir": "audio/intro-m8-1.mp3",
-     "mp3": "1k8br3QaPF0uH4BVMG6AgtITfbUQmqean",
-     "wav": "1YCna96ekgqUTMS_Hf80xO5Ei1mtSrFr2"
-    }
-   ],
-   "novo": "2026-11-26"
-  },
-  {
-   "n": 2,
-   "id": "how-deep",
-   "nome": "How Deep Is Your Love",
-   "versao": "M8",
-   "status": "enviada",
-   "ajustes": [
-    {
-     "texto": "Criar a faixa separada da abertura",
-     "feito": true
+      "n": 3,
+      "id": "down-under",
+      "nome": "Down Under",
+      "versao": "M9.1",
+      "status": "enviada",
+      "ajustes": [
+        {
+          "texto": "Retirar as falas iniciais",
+          "feito": false
+        }
+      ],
+      "versoes": [
+        {
+          "nome": "Down Under (M9.1)",
+          "obs": "Versão nova",
+          "ouvir": "audio/down-under-m9-1.mp3",
+          "mp3": "16eKBMucSlh9kAu3no0bN4nyiFCccQLi6",
+          "wav": "1ogvSNCUPyMPoMOLEYcyN8-zpCSAu3dtO"
+        }
+      ],
+      "novo": "2026-12-02"
     },
     {
-     "texto": "Se der, tirar a risada grossa no final",
-     "feito": true
-    }
-   ],
-   "versoes": [
-    {
-     "nome": "How Deep Is Your Love (M8)",
-     "obs": "Versão nova",
-     "ouvir": "audio/how-deep-m8.mp3",
-     "mp3": "1Thu2KvGdt8_iaVC6q79cAlbKjfmjtYdE",
-     "wav": "1K0dw4Z74WWAhg8EHJeqrUtV5Wzln3Ono"
-    }
-   ],
-   "novo": "2026-11-26"
-  },
-  {
-   "n": 3,
-   "id": "down-under",
-   "nome": "Down Under",
-   "versao": "M9",
-   "status": "enviada",
-   "ajustes": [
-    {
-     "texto": "Retirar as falas iniciais",
-     "feito": true
-    }
-   ],
-   "versoes": [
-    {
-     "nome": "Down Under (M9)",
-     "obs": "Versão nova",
-     "ouvir": "audio/down-under-m9.mp3",
-     "mp3": "1h0zSy72yTq_nxTgOAMWWnRA0J2jecUbj",
-     "wav": "1d1ZrigXCKdJ5tMIEm9OXQ3RB2QXg3FzV"
-    }
-   ],
-   "novo": "2026-11-26"
-  },
-  {
-   "n": 4,
-   "id": "girls-fun",
-   "nome": "Girls Just Want to Have Fun / Believe",
-   "versao": "M7.1",
-   "status": "enviada",
-   "ajustes": [
-    {
-     "texto": "Separar a What a Feeling em faixa nova",
-     "feito": true
-    }
-   ],
-   "versoes": [
-    {
-     "nome": "Girls Just Want to Have Fun / Believe (M7.1)",
-     "obs": "Versão nova",
-     "ouvir": "audio/girls-fun-m7-1.mp3",
-     "mp3": "1lZnaWthhq8WPuOCvh24TqaAQD0oRJcb4",
-     "wav": "1uho_VPa9GMzGPS5d8SEnRpG3_Er-6fUP"
-    }
-   ],
-   "novo": "2026-11-23"
-  },
-  {
-   "n": 5,
-   "id": "what-a-feeling",
-   "nome": "What a Feeling",
-   "versao": "M7.1",
-   "status": "enviada",
-   "ajustes": [
-    {
-     "texto": "Criar a faixa só com essa canção",
-     "feito": true
-    }
-   ],
-   "novo": "2026-11-24",
-   "versoes": [
-    {
-     "nome": "What a Feeling (M7.1)",
-     "obs": "Versão nova",
-     "ouvir": "audio/what-a-feeling-m7-1.mp3",
-     "mp3": "1ZwSa0_iya36LncVSF4LVLItEhzWIsk3W",
-     "wav": "1X536L9aGTjKtLPfJZweEHrWooHC5fBxE"
-    }
-   ]
-  },
-  {
-   "n": 6,
-   "id": "i-want-to-know",
-   "nome": "I Wanna Know What Love Is",
-   "versao": "M4",
-   "status": "enviada",
-   "ajustes": [
-    {
-     "texto": "Retirar o pianinho de outra música no final",
-     "feito": true
-    }
-   ],
-   "versoes": [
-    {
-     "nome": "I Wanna Know What Love Is (M4)",
-     "obs": "Versão nova",
-     "ouvir": "audio/i-want-to-know-m4.mp3",
-     "mp3": "1dpr-_j4P4bnaPGBdL6zBdV9nrbrXJScK",
-     "wav": "17VGjSuu6HQ15bhzIFRcHIv9ZN6BSLIux"
-    }
-   ],
-   "novo": "2026-11-27"
-  },
-  {
-   "n": 7,
-   "id": "home",
-   "nome": "Home (com o Dino)",
-   "versao": "M6.3",
-   "status": "enviada",
-   "ajustes": [
-    {
-     "texto": "Voz do Dino equivalente à do Arthur",
-     "feito": true
+      "n": 4,
+      "id": "girls-fun",
+      "nome": "Girls Just Want to Have Fun / Believe",
+      "versao": "M7.1",
+      "status": "enviada",
+      "ajustes": [
+        {
+          "texto": "Separar a What a Feeling em faixa nova",
+          "feito": true
+        }
+      ],
+      "versoes": [
+        {
+          "nome": "Girls Just Want to Have Fun / Believe (M7.1)",
+          "obs": "Versão nova",
+          "ouvir": "audio/girls-fun-m7-1.mp3",
+          "mp3": "1lZnaWthhq8WPuOCvh24TqaAQD0oRJcb4",
+          "wav": "1uho_VPa9GMzGPS5d8SEnRpG3_Er-6fUP"
+        }
+      ],
+      "novo": "2026-11-23"
     },
     {
-     "texto": "Mostrar o público quando os dois começam a cantar",
-     "feito": true
+      "n": 5,
+      "id": "what-a-feeling",
+      "nome": "What a Feeling",
+      "versao": "M7.1",
+      "status": "enviada",
+      "ajustes": [
+        {
+          "texto": "Criar a faixa só com essa canção",
+          "feito": true
+        }
+      ],
+      "novo": "2026-11-24",
+      "versoes": [
+        {
+          "nome": "What a Feeling (M7.1)",
+          "obs": "Versão nova",
+          "ouvir": "audio/what-a-feeling-m7-1.mp3",
+          "mp3": "1ZwSa0_iya36LncVSF4LVLItEhzWIsk3W",
+          "wav": "1X536L9aGTjKtLPfJZweEHrWooHC5fBxE"
+        }
+      ]
     },
     {
-     "texto": "Mostrar o público no “Arthur Rodrigues, Divinópolis”",
-     "feito": true
+      "n": 6,
+      "id": "i-want-to-know",
+      "nome": "I Wanna Know What Love Is",
+      "versao": "M4",
+      "status": "enviada",
+      "ajustes": [
+        {
+          "texto": "Retirar o pianinho de outra música no final",
+          "feito": true
+        }
+      ],
+      "versoes": [
+        {
+          "nome": "I Wanna Know What Love Is (M4)",
+          "obs": "Versão nova",
+          "ouvir": "audio/i-want-to-know-m4.mp3",
+          "mp3": "1dpr-_j4P4bnaPGBdL6zBdV9nrbrXJScK",
+          "wav": "17VGjSuu6HQ15bhzIFRcHIv9ZN6BSLIux"
+        }
+      ],
+      "novo": "2026-11-27"
     },
     {
-     "texto": "Mandar à parte o diálogo antes da música (fora do áudio)",
-     "feito": false
-    }
-   ],
-   "versoes": [
-    {
-     "nome": "Let me Go Home (M6.3)",
-     "obs": "Versão nova",
-     "ouvir": "audio/home-m6-3.mp3",
-     "mp3": "1-idGnr7_nh7FXeQcvPQpLzVuPtVoG5O4",
-     "wav": "1d596SDZT__pry-2z663hlD72oNvFNfDb"
-    }
-   ]
-  },
-  {
-   "n": 8,
-   "id": "lulu-santos",
-   "nome": "Lulu Santos",
-   "versao": "M3",
-   "status": "enviada",
-   "ajustes": [
-    {
-     "texto": "Afinar o início: “eu gosto tanto de você…”",
-     "feito": true
-    }
-   ],
-   "versoes": [
-    {
-     "nome": "Lulu Santos (M3)",
-     "obs": "Versão nova",
-     "ouvir": "audio/lulu-santos-m3.mp3",
-     "mp3": "16LBxtZSB81a41yj_5esesmBFDE_w-mz_",
-     "wav": "1GgMVHTRElMtl896javTA6NUNvBPHQ3XM"
-    }
-   ],
-   "novo": "2026-11-27"
-  },
-  {
-   "n": 9,
-   "id": "new-york",
-   "nome": "New York",
-   "versao": null,
-   "status": "ajuste",
-   "ajustes": [
-    {
-     "texto": "Corrigir a ambiência que sobe do nada em 2:29",
-     "feito": false
+      "n": 7,
+      "id": "home",
+      "nome": "Home (com o Dino)",
+      "versao": "M6.3",
+      "status": "enviada",
+      "ajustes": [
+        {
+          "texto": "Voz do Dino equivalente à do Arthur",
+          "feito": true
+        },
+        {
+          "texto": "Mostrar o público quando os dois começam a cantar",
+          "feito": true
+        },
+        {
+          "texto": "Mostrar o público no “Arthur Rodrigues, Divinópolis”",
+          "feito": true
+        },
+        {
+          "texto": "Mandar à parte o diálogo antes da música (fora do áudio)",
+          "feito": false
+        }
+      ],
+      "versoes": [
+        {
+          "nome": "Let me Go Home (M6.3)",
+          "obs": "Versão nova",
+          "ouvir": "audio/home-m6-3.mp3",
+          "mp3": "1-idGnr7_nh7FXeQcvPQpLzVuPtVoG5O4",
+          "wav": "1d596SDZT__pry-2z663hlD72oNvFNfDb"
+        }
+      ]
     },
     {
-     "texto": "Aumentar um pouco os metais do VS",
-     "feito": false
-    }
-   ]
-  },
-  {
-   "n": 10,
-   "id": "your-man",
-   "nome": "Your Man",
-   "versao": null,
-   "status": "ajuste",
-   "ajustes": [
-    {
-     "texto": "Tirar 1 min de instrumental e ir direto ao início",
-     "feito": false
+      "n": 8,
+      "id": "lulu-santos",
+      "nome": "Lulu Santos",
+      "versao": "M3",
+      "status": "enviada",
+      "ajustes": [
+        {
+          "texto": "Afinar o início: “eu gosto tanto de você…”",
+          "feito": true
+        }
+      ],
+      "versoes": [
+        {
+          "nome": "Lulu Santos (M3)",
+          "obs": "Versão nova",
+          "ouvir": "audio/lulu-santos-m3.mp3",
+          "mp3": "16LBxtZSB81a41yj_5esesmBFDE_w-mz_",
+          "wav": "1GgMVHTRElMtl896javTA6NUNvBPHQ3XM"
+        }
+      ],
+      "novo": "2026-11-27"
     },
     {
-     "texto": "Mostrar o público eufórico quando a música começa",
-     "feito": false
+      "n": 9,
+      "id": "new-york",
+      "nome": "New York",
+      "versao": null,
+      "status": "ajuste",
+      "ajustes": [
+        {
+          "texto": "Corrigir a ambiência que sobe do nada em 2:29",
+          "feito": false
+        },
+        {
+          "texto": "Aumentar um pouco os metais do VS",
+          "feito": false
+        }
+      ]
     },
     {
-     "texto": "Afinar o “lights down LOWWW” em 1:23",
-     "feito": false
-    }
-   ]
-  },
-  {
-   "n": 11,
-   "id": "pout-2",
-   "nome": "Who's Lovin You",
-   "versao": "M6.1",
-   "status": "enviada",
-   "ajustes": [
-    {
-     "texto": "Separar as duas músicas em duas faixas",
-     "feito": true
+      "n": 10,
+      "id": "your-man",
+      "nome": "Your Man",
+      "versao": null,
+      "status": "ajuste",
+      "ajustes": [
+        {
+          "texto": "Tirar 1 min de instrumental e ir direto ao início",
+          "feito": false
+        },
+        {
+          "texto": "Mostrar o público eufórico quando a música começa",
+          "feito": false
+        },
+        {
+          "texto": "Afinar o “lights down LOWWW” em 1:23",
+          "feito": false
+        }
+      ]
     },
     {
-     "texto": "Afinar o “WHEEEN” em 0:15",
-     "feito": true
-    }
-   ],
-   "versoes": [
-    {
-     "nome": "Who's Lovin You (M6.1)",
-     "obs": "Versão nova",
-     "ouvir": "audio/whos-lovin-you-m6-1.mp3",
-     "mp3": "1BrEu6Hz6EBAIpPeB6vHkYbJBS63OG5es",
-     "wav": "1wnoTEu-N4-18Dd5Wat9vOyBmJuzhPFbL"
-    }
-   ],
-   "novo": "2026-12-02"
-  },
-  {
-   "n": 12,
-   "id": "pout-2b",
-   "nome": "Pout 2 — 2ª música",
-   "versao": null,
-   "status": "ajuste",
-   "ajustes": [
-    {
-     "texto": "Criar a faixa com a 2ª música do pout-pourri",
-     "feito": false
-    }
-   ]
-  },
-  {
-   "n": 13,
-   "id": "so-far-away",
-   "nome": "So Far Away (pout)",
-   "versao": "M4.12",
-   "status": "enviada",
-   "ajustes": [
-    {
-     "texto": "Tirar a risada grossa",
-     "feito": true
+      "n": 11,
+      "id": "pout-2",
+      "nome": "Who's Lovin You",
+      "versao": "M6.1",
+      "status": "enviada",
+      "ajustes": [
+        {
+          "texto": "Separar as duas músicas em duas faixas",
+          "feito": true
+        },
+        {
+          "texto": "Afinar o “WHEEEN” em 0:15",
+          "feito": true
+        }
+      ],
+      "versoes": [
+        {
+          "nome": "Who's Lovin You (M6.1)",
+          "obs": "Versão nova",
+          "ouvir": "audio/whos-lovin-you-m6-1.mp3",
+          "mp3": "1BrEu6Hz6EBAIpPeB6vHkYbJBS63OG5es",
+          "wav": "1wnoTEu-N4-18Dd5Wat9vOyBmJuzhPFbL"
+        }
+      ],
+      "novo": "2026-12-02"
     },
     {
-     "texto": "Ver se dá pra pôr as guitarras do VS nos solos em que o Matheusinho erra",
-     "feito": true
-    }
-   ],
-   "versoes": [
-    {
-     "nome": "So Far Away (pout) (M4.12)",
-     "obs": "Versão nova",
-     "ouvir": "audio/so-far-away-m4-12.mp3",
-     "mp3": "1gH72txP_DeSnT9vPvDBU1e39G1uY6_JX",
-     "wav": "1tuU2kobssC8cf0QtQ__2fLy9ON78PTIX"
-    }
-   ],
-   "novo": "2026-11-26"
-  },
-  {
-   "n": 14,
-   "id": "sound-of-silence",
-   "nome": "Sound of Silence",
-   "versao": "M2",
-   "status": "enviada",
-   "ajustes": [
-    {
-     "texto": "Tirar a intro instrumental de 1 min, mantendo a mulher gritando",
-     "feito": true
+      "n": 12,
+      "id": "pout-2b",
+      "nome": "Pout 2 — 2ª música",
+      "versao": null,
+      "status": "ajuste",
+      "ajustes": [
+        {
+          "texto": "Criar a faixa com a 2ª música do pout-pourri",
+          "feito": false
+        }
+      ]
     },
     {
-     "texto": "Aumentar um pouco a reação do público quando ele começa a cantar",
-     "feito": true
-    }
-   ],
-   "versoes": [
+      "n": 13,
+      "id": "so-far-away",
+      "nome": "So Far Away (pout)",
+      "versao": "M4.12",
+      "status": "enviada",
+      "ajustes": [
+        {
+          "texto": "Tirar a risada grossa",
+          "feito": true
+        },
+        {
+          "texto": "Ver se dá pra pôr as guitarras do VS nos solos em que o Matheusinho erra",
+          "feito": true
+        }
+      ],
+      "versoes": [
+        {
+          "nome": "So Far Away (pout) (M4.12)",
+          "obs": "Versão nova",
+          "ouvir": "audio/so-far-away-m4-12.mp3",
+          "mp3": "1gH72txP_DeSnT9vPvDBU1e39G1uY6_JX",
+          "wav": "1tuU2kobssC8cf0QtQ__2fLy9ON78PTIX"
+        }
+      ],
+      "novo": "2026-11-26"
+    },
     {
-     "nome": "Sound of Silence (M2)",
-     "obs": "Versão nova",
-     "ouvir": "audio/sound-of-silence-m2.mp3",
-     "mp3": "1v-BPGEAhcBCke42mjyfA0HmvX1lpqXkR",
-     "wav": "1fZ0UKhScPBtPl9Z2HMD6kB5sfmJFNbUl"
-    }
-   ],
-   "novo": "2026-12-02"
-  },
-  {
-   "n": 15,
-   "id": "the-scientist",
-   "nome": "The Scientist",
-   "versao": "M6.1",
-   "status": "enviada",
-   "ajustes": [
+      "n": 14,
+      "id": "sound-of-silence",
+      "nome": "Sound of Silence",
+      "versao": "M2",
+      "status": "enviada",
+      "ajustes": [
+        {
+          "texto": "Tirar a intro instrumental de 1 min, mantendo a mulher gritando",
+          "feito": true
+        },
+        {
+          "texto": "Aumentar um pouco a reação do público quando ele começa a cantar",
+          "feito": true
+        }
+      ],
+      "versoes": [
+        {
+          "nome": "Sound of Silence (M2)",
+          "obs": "Versão nova",
+          "ouvir": "audio/sound-of-silence-m2.mp3",
+          "mp3": "1v-BPGEAhcBCke42mjyfA0HmvX1lpqXkR",
+          "wav": "1fZ0UKhScPBtPl9Z2HMD6kB5sfmJFNbUl"
+        }
+      ],
+      "novo": "2026-12-02"
+    },
     {
-     "texto": "Aumentar a 2ª voz do VS no refrão com a banda toda",
-     "feito": true
-    }
-   ],
-   "versoes": [
+      "n": 15,
+      "id": "the-scientist",
+      "nome": "The Scientist",
+      "versao": "M6.1",
+      "status": "enviada",
+      "ajustes": [
+        {
+          "texto": "Aumentar a 2ª voz do VS no refrão com a banda toda",
+          "feito": true
+        }
+      ],
+      "versoes": [
+        {
+          "nome": "The Scientist (M6.1)",
+          "obs": "Versão nova",
+          "ouvir": "audio/the-scientist-m6-1.mp3",
+          "mp3": "1KFw2yylpFCDieiQiNgaZRELhwzm8GaGU",
+          "wav": "1wBlOZecfEM1AR5i7WYd2QpqGOmnZM5qk"
+        }
+      ],
+      "novo": "2026-12-02"
+    },
     {
-     "nome": "The Scientist (M6.1)",
-     "obs": "Versão nova",
-     "ouvir": "audio/the-scientist-m6-1.mp3",
-     "mp3": "1KFw2yylpFCDieiQiNgaZRELhwzm8GaGU",
-     "wav": "1wBlOZecfEM1AR5i7WYd2QpqGOmnZM5qk"
-    }
-   ],
-   "novo": "2026-12-02"
-  },
-  {
-   "n": 16,
-   "id": "bob-dylan",
-   "nome": "Bob Dylan",
-   "versao": "M5.1",
-   "status": "enviada",
-   "ajustes": [],
-   "versoes": [
+      "n": 16,
+      "id": "bob-dylan",
+      "nome": "Bob Dylan",
+      "versao": "M5.1",
+      "status": "enviada",
+      "ajustes": [],
+      "versoes": [
+        {
+          "nome": "Bob Dylan (M5.1)",
+          "obs": "Versão nova",
+          "ouvir": "audio/bob-dylan-m5-1.mp3",
+          "mp3": "1OMEm4-es9U73sS1tbqnPzjUoSTSNg6F5",
+          "wav": "19HAK28enUC-uvSvg9WwM1uIfg0P8NZ9p"
+        }
+      ],
+      "novo": "2026-12-02"
+    },
     {
-     "nome": "Bob Dylan (M5.1)",
-     "obs": "Versão nova",
-     "ouvir": "audio/bob-dylan-m5-1.mp3",
-     "mp3": "1OMEm4-es9U73sS1tbqnPzjUoSTSNg6F5",
-     "wav": "19HAK28enUC-uvSvg9WwM1uIfg0P8NZ9p"
+      "n": 17,
+      "id": "pout-1",
+      "nome": "Pout 1",
+      "versao": null,
+      "status": "ajuste",
+      "ajustes": []
+    },
+    {
+      "n": 18,
+      "id": "unchained-melody",
+      "nome": "Unchained Melody",
+      "versao": null,
+      "status": "ajuste",
+      "ajustes": []
     }
-   ],
-   "novo": "2026-12-02"
-  },
-  {
-   "n": 17,
-   "id": "pout-1",
-   "nome": "Pout 1",
-   "versao": null,
-   "status": "ajuste",
-   "ajustes": []
-  },
-  {
-   "n": 18,
-   "id": "unchained-melody",
-   "nome": "Unchained Melody",
-   "versao": null,
-   "status": "ajuste",
-   "ajustes": []
-  }
- ]
+  ]
 }
