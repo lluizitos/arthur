@@ -100,14 +100,14 @@ footer{color:var(--dim);font-size:12px;margin-top:26px;text-align:center}
     <div class="sub" id="sub">Embaixo de cada música estão os ajustes que você pediu, marcados conforme ficam prontos.</div>
     <div class="count" id="count"></div>
   </header>
-  <div class="box geralbox" id="ajgeral" hidden></div>
-  <div class="list" id="list"></div>
-
   <div id="envio" hidden>
   <h2>Mandar arquivos</h2>
-  <div class="sub" style="margin-bottom:12px">Áudio, vídeo, referência… qualquer coisa que eu precise. Cai direto na minha pasta.</div>
+  <div class="sub" style="margin-bottom:12px">Zip, stems, guia, vídeo, referência… pode mandar vários de uma vez. Cai direto na minha pasta.</div>
   <div class="box" id="geral"></div>
   </div>
+
+  <div class="box geralbox" id="ajgeral" hidden></div>
+  <div class="list" id="list"></div>
 
   <footer id="foot"></footer>
 </div>
@@ -221,7 +221,7 @@ function b64(blob){return new Promise((res,rej)=>{const r=new FileReader();r.onl
 async function enviar(f,musica,obs,ui){
   if(!ENVIO)throw new Error("sem endereço de envio");
   ui.set(0);
-  const s=await post({acao:"iniciar",musica,nome:f.name,tamanho:f.size,tipo:f.type||"application/octet-stream",obs});
+  const s=await post({acao:"iniciar",musica,nome:"Arthur - "+f.name,tamanho:f.size,tipo:f.type||"application/octet-stream",obs});
   let ini=0;
   while(ini<f.size){
     const fim=Math.min(ini+CH,f.size);const dados=await b64(f.slice(ini,fim));
