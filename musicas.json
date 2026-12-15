@@ -216,8 +216,8 @@
       "n": 9,
       "id": "new-york",
       "nome": "New York",
-      "versao": null,
-      "status": "ajuste",
+      "versao": "M1",
+      "status": "enviada",
       "ajustes": [
         {
           "texto": "Corrigir a ambiência que sobe do nada em 2:29",
@@ -226,6 +226,16 @@
         {
           "texto": "Aumentar um pouco os metais do VS",
           "feito": false
+        }
+      ],
+      "novo": "2026-12-15",
+      "versoes": [
+        {
+          "nome": "New York (M1)",
+          "obs": "Versão nova",
+          "ouvir": "audio/new-york-m1.mp3",
+          "mp3": "14p4MdS1DaF2KS0aVjdT3fwT7zY1mpSte",
+          "wav": "1BBzfrbaLM4mBiJamTTONCAWAgr5cvJc2"
         }
       ]
     },
