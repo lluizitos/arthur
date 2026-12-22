@@ -1,5 +1,5 @@
 {
-  "atualizado": "24/11/2026",
+  "atualizado": "22/12/2026",
   "geral": [
     "Fade de 0,5 s no início e no fim de todas as músicas"
   ],
@@ -368,7 +368,7 @@
       "n": 15,
       "id": "the-scientist",
       "nome": "The Scientist",
-      "versao": "M6.1",
+      "versao": "M8",
       "status": "enviada",
       "ajustes": [
         {
@@ -378,14 +378,14 @@
       ],
       "versoes": [
         {
-          "nome": "The Scientist (M6.1)",
-          "obs": "Versão nova",
-          "ouvir": "audio/the-scientist-m6-1.mp3",
-          "mp3": "1KFw2yylpFCDieiQiNgaZRELhwzm8GaGU",
-          "wav": "1wBlOZecfEM1AR5i7WYd2QpqGOmnZM5qk"
+          "nome": "The Scientist (M8)",
+          "obs": "Alterações: removi as suas falas no início e voltei com a ambiência que estava mutada",
+          "ouvir": "audio/the-scientist-m8.mp3",
+          "mp3": "1_yKMebcPNcK6iqMUyA5DYyScRKDUzsEf",
+          "wav": "1hxRUxVFXKeJP_XOoZKBeEMvb3Bkh5gla"
         }
       ],
-      "novo": "2026-12-02"
+      "novo": "2026-12-22"
     },
     {
       "n": 16,
