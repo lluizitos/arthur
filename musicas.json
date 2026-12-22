@@ -417,9 +417,19 @@
       "n": 18,
       "id": "unchained-melody",
       "nome": "Unchained Melody",
-      "versao": null,
-      "status": "ajuste",
-      "ajustes": []
+      "versao": "M10",
+      "status": "enviada",
+      "ajustes": [],
+      "versoes": [
+        {
+          "nome": "Unchained Melody (M10)",
+          "obs": "Alteração: fade in e fade out",
+          "ouvir": "audio/unchained-melody-m10.mp3",
+          "mp3": "1Jykv_GMTbAJW6h_Wv3blszwIZNuBWFqp",
+          "wav": "1fnagQlAaUfXuHkEXm36OECuL0jPR7I6D"
+        }
+      ],
+      "novo": "2026-12-22"
     }
   ]
 }
