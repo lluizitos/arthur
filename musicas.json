@@ -264,7 +264,7 @@
       "n": 11,
       "id": "pout-2",
       "nome": "Who's Lovin You",
-      "versao": "M6.1",
+      "versao": "M7",
       "status": "enviada",
       "ajustes": [
         {
@@ -278,14 +278,14 @@
       ],
       "versoes": [
         {
-          "nome": "Who's Lovin You (M6.1)",
-          "obs": "Versão nova",
-          "ouvir": "audio/whos-lovin-you-m6-1.mp3",
-          "mp3": "1BrEu6Hz6EBAIpPeB6vHkYbJBS63OG5es",
-          "wav": "1wnoTEu-N4-18Dd5Wat9vOyBmJuzhPFbL"
+          "nome": "Who's Lovin You (M7)",
+          "obs": "Alteração: correção da afinação da voz na primeira entrada",
+          "ouvir": "audio/whos-lovin-you-m7.mp3",
+          "mp3": "1WB039wMhQbL8X-pE4wK_hqWR4Tewyion",
+          "wav": "1sbTw3vSCs4nhAwdg3HYMpBGN2QSQsDoS"
         }
       ],
-      "novo": "2026-12-02"
+      "novo": "2026-12-22"
     },
     {
       "n": 12,
