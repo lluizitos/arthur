@@ -1,5 +1,5 @@
 {
-  "atualizado": "22/12/2026",
+  "atualizado": "23/12/2026",
   "geral": [
     "Fade de 0,5 s no início e no fim de todas as músicas"
   ],
@@ -243,8 +243,8 @@
       "n": 10,
       "id": "your-man",
       "nome": "Your Man",
-      "versao": null,
-      "status": "ajuste",
+      "versao": "M3.1",
+      "status": "enviada",
       "ajustes": [
         {
           "texto": "Tirar 1 min de instrumental e ir direto ao início",
@@ -258,7 +258,17 @@
           "texto": "Afinar o “lights down LOWWW” em 1:23",
           "feito": false
         }
-      ]
+      ],
+      "versoes": [
+        {
+          "nome": "Your Man (M3.1)",
+          "obs": "Versão nova",
+          "ouvir": "audio/your-man-m3-1.mp3",
+          "mp3": "1_R2N0u8--iZemwYQXwizDZjcvrgzYtIp",
+          "wav": "1WtSuaazTpEaDMuZo_ddrD6a3uD0XvfI7"
+        }
+      ],
+      "novo": "2026-12-23"
     },
     {
       "n": 11,
