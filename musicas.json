@@ -1,8 +1,6 @@
 {
   "atualizado": "23/12/2026",
-  "geral": [
-    "Fade de 0,5 s no início e no fim de todas as músicas"
-  ],
+  "geral": [],
   "envio_url": "https://script.google.com/macros/s/AKfycbxB84gVMIH1AbQ4jGnEBnaK5kacSRgePgAMtxhatydv_McmRSsJimQ7pESC4QS8dwyl/exec",
   "musicas": [
     {
@@ -10,7 +8,7 @@
       "id": "intro",
       "nome": "Intro / Feeling Good",
       "versao": "M8.1",
-      "status": "enviada",
+      "status": "finalizada",
       "ajustes": [
         {
           "texto": "Corrigir a voz abafada em 1:50",
@@ -41,7 +39,7 @@
       "id": "how-deep",
       "nome": "How Deep Is Your Love",
       "versao": "M8",
-      "status": "enviada",
+      "status": "finalizada",
       "ajustes": [
         {
           "texto": "Criar a faixa separada da abertura",
@@ -68,11 +66,11 @@
       "id": "down-under",
       "nome": "Down Under",
       "versao": "M9.1",
-      "status": "enviada",
+      "status": "finalizada",
       "ajustes": [
         {
           "texto": "Retirar as falas iniciais",
-          "feito": false
+          "feito": true
         }
       ],
       "versoes": [
@@ -91,7 +89,7 @@
       "id": "girls-fun",
       "nome": "Girls Just Want to Have Fun / Believe",
       "versao": "M7.1",
-      "status": "enviada",
+      "status": "finalizada",
       "ajustes": [
         {
           "texto": "Separar a What a Feeling em faixa nova",
@@ -114,7 +112,7 @@
       "id": "what-a-feeling",
       "nome": "What a Feeling",
       "versao": "M7.1",
-      "status": "enviada",
+      "status": "finalizada",
       "ajustes": [
         {
           "texto": "Criar a faixa só com essa canção",
@@ -137,7 +135,7 @@
       "id": "i-want-to-know",
       "nome": "I Wanna Know What Love Is",
       "versao": "M4",
-      "status": "enviada",
+      "status": "finalizada",
       "ajustes": [
         {
           "texto": "Retirar o pianinho de outra música no final",
@@ -160,7 +158,7 @@
       "id": "home",
       "nome": "Home (com o Dino)",
       "versao": "M6.3",
-      "status": "enviada",
+      "status": "finalizada",
       "ajustes": [
         {
           "texto": "Voz do Dino equivalente à do Arthur",
@@ -194,7 +192,7 @@
       "id": "lulu-santos",
       "nome": "Lulu Santos",
       "versao": "M3",
-      "status": "enviada",
+      "status": "finalizada",
       "ajustes": [
         {
           "texto": "Afinar o início: “eu gosto tanto de você…”",
@@ -217,7 +215,7 @@
       "id": "new-york",
       "nome": "New York",
       "versao": "M1",
-      "status": "enviada",
+      "status": "finalizada",
       "ajustes": [
         {
           "texto": "Corrigir a ambiência que sobe do nada em 2:29",
@@ -244,19 +242,19 @@
       "id": "your-man",
       "nome": "Your Man",
       "versao": "M3.1",
-      "status": "enviada",
+      "status": "finalizada",
       "ajustes": [
         {
           "texto": "Tirar 1 min de instrumental e ir direto ao início",
-          "feito": false
+          "feito": true
         },
         {
           "texto": "Mostrar o público eufórico quando a música começa",
-          "feito": false
+          "feito": true
         },
         {
           "texto": "Afinar o “lights down LOWWW” em 1:23",
-          "feito": false
+          "feito": true
         }
       ],
       "versoes": [
@@ -275,7 +273,7 @@
       "id": "pout-2",
       "nome": "Who's Lovin You",
       "versao": "M7",
-      "status": "enviada",
+      "status": "finalizada",
       "ajustes": [
         {
           "texto": "Separar as duas músicas em duas faixas",
@@ -302,7 +300,7 @@
       "id": "pout-2b",
       "nome": "It's Now or Never",
       "versao": "M6.1",
-      "status": "enviada",
+      "status": "finalizada",
       "ajustes": [
         {
           "texto": "Criar a faixa com a 2ª música do pout-pourri",
@@ -325,7 +323,7 @@
       "id": "so-far-away",
       "nome": "So Far Away (pout)",
       "versao": "M4.12",
-      "status": "enviada",
+      "status": "finalizada",
       "ajustes": [
         {
           "texto": "Tirar a risada grossa",
@@ -352,7 +350,7 @@
       "id": "sound-of-silence",
       "nome": "Sound of Silence",
       "versao": "M2",
-      "status": "enviada",
+      "status": "finalizada",
       "ajustes": [
         {
           "texto": "Tirar a intro instrumental de 1 min, mantendo a mulher gritando",
@@ -379,7 +377,7 @@
       "id": "the-scientist",
       "nome": "The Scientist",
       "versao": "M8",
-      "status": "enviada",
+      "status": "finalizada",
       "ajustes": [
         {
           "texto": "Aumentar a 2ª voz do VS no refrão com a banda toda",
@@ -402,7 +400,7 @@
       "id": "bob-dylan",
       "nome": "Bob Dylan",
       "versao": "M5.1",
-      "status": "enviada",
+      "status": "finalizada",
       "ajustes": [],
       "versoes": [
         {
@@ -420,7 +418,7 @@
       "id": "pout-1",
       "nome": "Pout 1",
       "versao": "M9",
-      "status": "enviada",
+      "status": "finalizada",
       "ajustes": [],
       "versoes": [
         {
@@ -438,7 +436,7 @@
       "id": "unchained-melody",
       "nome": "Unchained Melody",
       "versao": "M10",
-      "status": "enviada",
+      "status": "finalizada",
       "ajustes": [],
       "versoes": [
         {
